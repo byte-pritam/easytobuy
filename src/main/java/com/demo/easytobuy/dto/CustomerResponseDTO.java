@@ -1,16 +1,13 @@
 package com.demo.easytobuy.dto;
 
-import com.demo.easytobuy.entity.Customer;
-
 import java.time.LocalDateTime;
 
-public record CustomerResponse(
+public record CustomerResponseDTO(
         Long customerId,
         String firstName,
         String lastName,
         String email,
-        String phoneNumber,
-        LocalDateTime createdAt
+        String phoneNumber
 
 ) {
 //    public CustomerResponse toCustomerResponseDTO(Customer customer){

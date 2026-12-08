@@ -3,7 +3,7 @@ package com.demo.easytobuy.dto;
 import lombok.Data;
 
 @Data
-public class CustomerUpdateRequest {
+public class CustomerUpdateRequestDTO {
 
     private String firstName;
 
