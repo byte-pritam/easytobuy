@@ -5,6 +5,6 @@
 2) Delete API
 	. Delete by Id
 
-3) Add DAO classes and implement validation , add validation in Entity class as well
+3) Add DTO classes and implement validation , add validation in Entity class as well
 4) Add global exception handler
 5) Handle exception for all API
